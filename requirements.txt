@@ -1,0 +1,27 @@
+```txt
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+opendatasets
+wordcloud
+joblib
+pickle-mixin
+
+# NLP
+nltk
+textblob
+vaderSentiment
+
+# Deep Learning
+tensorflow
+keras
+
+# Transformers
+transformers
+torch  # Needed for some Hugging Face models
+
+# Utilities
+tqdm
